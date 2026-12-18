@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nandi Tutors | Holiday Tuition, Grades 4 to 12</title>
+  <meta name="description" content="Holiday tuition for Grades 4 to 12 across IEB, CAPS and IGCSE.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy:#12285f; --gold:#f2b01e; --blue:#2563eb; --ink:#1b2540;
+      --muted:#4b5778; --soft:#eef4ff; --line:#dce5f7; --wa:#25d366;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:70px; }
+    body { margin:0; font-family:Poppins,system-ui,sans-serif; color:var(--ink); line-height:1.55; }
+    a { color:inherit; }
+    .wrap { max-width:1080px; margin:auto; padding:0 20px; }
+    .banner { background:var(--navy); color:#ffe29a; text-align:center; font-size:13px; padding:8px 14px; }
+    nav { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.96); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+    nav .wrap { height:62px; display:flex; align-items:center; justify-content:space-between; }
+    .brand { color:var(--navy); text-decoration:none; font-size:20px; font-weight:800; }
+    .brand i { color:var(--gold); font-style:normal; }
+    .links { display:none; gap:24px; font-size:15px; }
+    .links a { color:var(--muted); text-decoration:none; }
+    .links a:hover { color:var(--blue); }
+    .btn { display:inline-flex; min-height:48px; align-items:center; justify-content:center; border-radius:999px; padding:12px 24px; font-weight:700; text-decoration:none; transition:.2s; }
+    .btn:hover { transform:translateY(-2px); box-shadow:0 10px 22px rgba(18,40,95,.18); }
+    .gold { background:var(--gold); color:var(--navy); }
+    .navy { background:var(--navy); color:#fff; }
+    .ghost { border:2px solid var(--navy); background:#fff; color:var(--navy); }
+    nav .btn { min-height:42px; padding:8px 18px; font-size:14px; }
+    .hero { overflow:hidden; background:linear-gradient(160deg,#e3eeff,#fff 65%); padding:36px 0 60px; }
+    .hero .wrap { display:grid; gap:40px; align-items:center; }
+    .eyebrow { display:inline-block; background:#fff1c7; color:#7a5200; border-radius:999px; padding:6px 14px; font-size:13px; font-weight:700; letter-spacing:2px; }
+    h1 { margin:16px 0; color:var(--navy); font-size:clamp(36px,8vw,62px); line-height:1.08; font-weight:800; }
+    h1 span { background:linear-gradient(transparent 62%,#f9d56e 62%); }
+    .lead { max-width:520px; margin:0 0 24px; color:var(--muted); font-size:18px; }
+    .cta { display:flex; flex-wrap:wrap; gap:12px; }
+    .chips { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .chips b { border:1px solid var(--line); border-radius:999px; background:#fff; padding:6px 14px; color:var(--navy); font-size:14px; }
+    .hero-art { position:relative; min-height:390px; max-width:420px; width:100%; margin:auto; border-radius:38% 62% 52% 48%/46% 42% 58% 54%; background:linear-gradient(135deg,#f9d56e 0 18%,#fff 18% 24%,#23458d 24% 78%,#9ebdff 78%); box-shadow:0 24px 50px rgba(18,40,95,.25); display:grid; place-items:center; }
+    .learner { width:210px; height:210px; border-radius:50%; background:#fff; border:12px solid rgba(255,255,255,.75); display:grid; place-items:center; color:var(--navy); text-align:center; font-size:88px; box-shadow:0 16px 30px rgba(18,40,95,.15); }
+    .badge { position:absolute; left:-6px; bottom:18px; border-radius:18px; background:var(--gold); color:var(--navy); padding:12px 18px; font-weight:800; box-shadow:0 10px 24px rgba(0,0,0,.18); }
+    .badge small { display:block; font-size:12px; font-weight:600; }
+    .logochip { position:absolute; right:-6px; top:-10px; border-radius:18px; background:#fff; box-shadow:0 10px 24px rgba(18,40,95,.2); padding:12px 14px; color:var(--navy); font-weight:800; }
+    .strip { background:var(--navy); padding:18px 0; }
+    .strip .wrap { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; color:#fff; font-size:15px; }
+    .strip span::before { content:"✓"; margin-right:8px; color:var(--gold); font-weight:800; }
+    section { padding:64px 0; }
+    .alt { background:var(--soft); }
+    .tag { color:var(--blue); font-size:13px; font-weight:700; letter-spacing:2px; }
+    h2 { margin:6px 0 10px; color:var(--navy); font-size:clamp(26px,5vw,38px); line-height:1.15; }
+    .sub { max-width:560px; margin:0 0 28px; color:var(--muted); }
+    .grid { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); }
+    .sc { display:flex; align-items:center; gap:14px; border:1px solid var(--line); border-radius:18px; background:#fff; padding:16px; transition:.2s; }
+    .sc:hover { transform:translateY(-4px); box-shadow:0 12px 26px rgba(18,40,95,.12); }
+    .ic { flex:none; display:grid; width:46px; height:46px; place-items:center; border-radius:14px; background:var(--soft); font-size:22px; }
+    .sc b { display:block; } .sc small { color:var(--muted); }
+    .about { display:grid; gap:32px; align-items:center; }
+    .about p { margin:0 0 14px; color:var(--muted); }
+    .note { display:inline-block; border-radius:8px; background:#fff1c7; color:#7a5200; padding:3px 10px; font-size:12px; }
+    .vals { display:grid; gap:14px; }
+    .val { border:1px solid var(--line); border-left:6px solid var(--gold); border-radius:16px; background:#fff; padding:16px 18px; }
+    .val b { color:var(--navy); font-size:18px; } .val p { margin:2px 0 0; font-size:14px; }
+    .step { position:relative; border:1px solid var(--line); border-radius:20px; background:#fff; padding:24px; }
+    .num { display:grid; width:44px; height:44px; margin-bottom:12px; place-items:center; border-radius:50%; background:var(--navy); color:#fff; font-weight:800; }
+    .step b { color:var(--navy); font-size:18px; } .step p { margin:4px 0 0; color:var(--muted); }
+    .price { border:1px solid var(--line); border-radius:22px; background:#fff; padding:26px; text-align:center; }
+    .price.featured { background:var(--navy); color:#fff; transform:scale(1.03); }
+    .tg { display:inline-block; border-radius:999px; background:#fff1c7; color:#7a5200; padding:3px 12px; font-size:12px; font-weight:700; }
+    .price h3 { margin:12px 0 0; } .amt { margin:6px 0; color:var(--blue); font-size:44px; line-height:1.1; font-weight:800; }
+    .price.featured .amt { color:var(--gold); } .price p { margin:0; font-size:14px; opacity:.85; }
+    .band { background:linear-gradient(135deg,var(--navy),#1e3e8f); color:#fff; text-align:center; padding:64px 0; }
+    .band h2 { max-width:720px; margin:0 auto 20px; color:#fff; }
+    .contact { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); }
+    .cc { display:block; border:1px solid var(--line); border-radius:20px; background:#fff; padding:22px; text-decoration:none; }
+    .cc small { color:var(--muted); } .cc b { display:block; color:var(--navy); font-size:19px; word-break:break-word; }
+    footer { background:#0c1b45; color:#c9d4f2; text-align:center; font-size:14px; padding:26px 20px calc(90px + env(safe-area-inset-bottom,0px)); }
+    .wa { position:fixed; right:16px; bottom:calc(16px + env(safe-area-inset-bottom,0px)); z-index:50; display:flex; align-items:center; gap:10px; text-decoration:none; }
+    .wa .dot { position:relative; display:grid; width:56px; height:56px; place-items:center; border-radius:50%; background:var(--wa); box-shadow:0 8px 22px rgba(0,0,0,.28); }
+    .wa svg { width:30px; height:30px; fill:#fff; }
+    .wa .tip { white-space:nowrap; border-radius:14px; background:#fff; color:var(--navy); padding:10px 14px; font-size:14px; font-weight:700; box-shadow:0 8px 22px rgba(0,0,0,.2); }
+    @media (min-width:860px) { .links { display:flex; } .hero .wrap { grid-template-columns:1.1fr .9fr; } .about { grid-template-columns:1.1fr .9fr; } section { padding:84px 0; } }
+    @media (prefers-reduced-motion:reduce) { * { transition:none!important; } html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <div class="banner">Sample website made for Nandi Tutors by Kelmo Web Dev. Prices and about text are examples.</div>
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="#top">Nandi<i>.</i> Tutors</a>
+      <div class="links"><a href="#about">About</a><a href="#subjects">Subjects</a><a href="#how">How it works</a><a href="#prices">Prices</a><a href="#contact">Contact</a></div>
+      <a class="btn gold" href="https://wa.me/27767627648?text=Hi%20Nandi%20Tutors%2C%20I%27d%20like%20to%20book%20lessons%20for%20my%20child.">Book now</a>
+    </div>
+  </nav>
+  <header class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">HOLIDAY TUITION</span>
+        <h1>Keep Learning, <span>Stay Ahead!</span></h1>
+        <p class="lead">Friendly, personalised lessons for Grades 4 to 12. One-on-one or in small groups, across IEB, CAPS and IGCSE.</p>
+        <div class="cta"><a class="btn gold" href="https://wa.me/27767627648?text=Hi%20Nandi%20Tutors%2C%20I%27d%20like%20to%20book%20lessons%20for%20my%20child.">Book Your Holiday Lessons</a><a class="btn ghost" href="#subjects">See subjects</a></div>
+        <div class="chips"><b>Grades 4–12</b><b>IEB | CAPS | IGCSE</b><b>Learn · Improve · Excel</b></div>
+      </div>
+      <div class="hero-art"><div class="learner" aria-label="Learner">📚</div><div class="logochip">Nandi Tutors</div><div class="badge">Grades 4–12<small>Holiday classes open</small></div></div>
+    </div>
+  </header>
+  <div class="strip"><div class="wrap"><span>One-on-One &amp; Group Classes</span><span>Qualified &amp; Experienced Tutor</span><span>Personalised Learning</span><span>Exam Preparation</span><span>Homework Support</span></div></div>
+  <section id="about" class="alt">
+    <div class="wrap about">
+      <div><span class="tag">ABOUT US</span><h2>Learning that builds real confidence</h2><p>Nandi Tutors helps learners understand their work, improve their marks and feel proud of what they can do. Whether your child needs to catch up, keep ahead or prepare for exams, every lesson is clear, patient and personal.</p><span class="note">Sample text: replace with your own story</span></div>
+      <div class="vals"><div class="val"><b>Learn</b><p>Clear explanations that make sense, one step at a time.</p></div><div class="val"><b>Improve</b><p>Regular practice and feedback that lift results.</p></div><div class="val"><b>Excel</b><p>Exam preparation that turns confidence into top marks.</p></div></div>
+    </div>
+  </section>
+  <section id="subjects">
+    <div class="wrap">
+      <span class="tag">OUR HOLIDAY CLASSES COVER</span><h2>Subjects for every learner</h2><p class="sub">From Grade 4 up to matric, in English and Afrikaans.</p>
+      <div class="grid">
+        <div class="sc"><span class="ic">📖</span><div><b>English</b><small>Reading, Writing, Speaking</small></div></div>
+        <div class="sc"><span class="ic">➗</span><div><b>Mathematics</b></div></div>
+        <div class="sc"><span class="ic">🗣️</span><div><b>Afrikaans</b></div></div>
+        <div class="sc"><span class="ic">🔬</span><div><b>Natural Science</b></div></div>
+        <div class="sc"><span class="ic">🌱</span><div><b>Life Sciences</b></div></div>
+        <div class="sc"><span class="ic">💼</span><div><b>EMS</b></div></div>
+        <div class="sc"><span class="ic">📊</span><div><b>Business Studies</b></div></div>
+        <div class="sc"><span class="ic">🧾</span><div><b>Accounting</b></div></div>
+        <div class="sc"><span class="ic">⚡</span><div><b>Physical Science</b></div></div>
+        <div class="sc"><span class="ic">🧭</span><div><b>Life Orientation</b></div></div>
+        <div class="sc"><span class="ic">✨</span><div><b>And More!</b><small>Ask us about your subject</small></div></div>
+      </div>
+    </div>
+  </section>
+  <section id="how" class="alt">
+    <div class="wrap"><span class="tag">HOW IT WORKS</span><h2>Booking is easy</h2><p class="sub">Three simple steps to get your child started this holiday.</p>
+      <div class="grid"><div class="step"><div class="num">1</div><b>Message us</b><p>Tell us your child's grade, subject and what they need help with.</p></div><div class="step"><div class="num">2</div><b>Pick a time</b><p>Choose a one-on-one or group slot that suits your family.</p></div><div class="step"><div class="num">3</div><b>Start learning</b><p>Your child gets focused help and builds confidence fast.</p></div></div>
+    </div>
+  </section>
+  <section id="prices">
+    <div class="wrap"><span class="tag">PRICES</span><h2>Simple holiday rates</h2><p class="sub">Example prices only. Your real rates go here.</p>
+      <div class="grid"><div class="price"><span class="tg">Example</span><h3>Single lesson</h3><div class="amt">R180</div><p>One hour, one-on-one</p></div><div class="price featured"><span class="tg">Example</span><h3>Holiday pack</h3><div class="amt">R800</div><p>5 one-hour lessons</p></div><div class="price"><span class="tg">Example</span><h3>Small group</h3><div class="amt">R110</div><p>Per learner, one hour</p></div></div>
+    </div>
+  </section>
+  <div class="band"><div class="wrap"><h2>Let's make the most of the holidays and boost your confidence!</h2><a class="btn gold" href="https://wa.me/27767627648?text=Hi%20Nandi%20Tutors%2C%20I%27d%20like%20to%20book%20lessons%20for%20my%20child.">Book Your Holiday Lessons Today</a></div></div>
+  <section id="contact">
+    <div class="wrap"><span class="tag">CONTACT</span><h2>Get in touch</h2><p class="sub">We reply as soon as we can.</p><div class="contact"><a class="cc" href="https://wa.me/27767627648?text=Hi%20Nandi%20Tutors%2C%20I%27d%20like%20to%20book%20lessons%20for%20my%20child."><small>WhatsApp</small><b>+27 76 762 7648</b></a><a class="cc" href="mailto:nanditutors135@gmail.com"><small>Email</small><b>nanditutors135@gmail.com</b></a></div></div>
+  </section>
+  <footer>&copy; Nandi Tutors &middot; Sample website by Kelmo Web Dev &middot; WhatsApp 083 682 9722</footer>
+  <a class="wa" href="https://wa.me/27767627648?text=Hi%20Nandi%20Tutors%2C%20I%27d%20like%20to%20book%20lessons%20for%20my%20child." aria-label="Book lessons for your child on WhatsApp"><span class="tip">Book for your child</span><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.08c-.24.68-1.4 1.3-1.94 1.38-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.63-.6-2.86-1.23-4.73-4.12-4.87-4.31-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08.99-2.37.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.95.92.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg></span></a>
+</body>
+</html>
